@@ -2,7 +2,22 @@
 
 # FreesearchR-knowledge NEWS
 
-## Unreleased (2026-11-12)
+## Unreleased (2026-12-14)
+
+#### New features
+
+- new book chapter of creating a new factor
+  ([2976ef4](https://github.com/FreesearchR/FreesearchR-knowledge/tree/2976ef4ab9c66b5b15a94e2ea588acb0b3a8e6e2))
+
+#### Other changes
+
+- render of latest version
+  ([482b3ed](https://github.com/FreesearchR/FreesearchR-knowledge/tree/482b3edcedf612ff946c89b9de54a8ce44295374))
+
+Full set of changes:
+[`v2026.11.2...482b3ed`](https://github.com/FreesearchR/FreesearchR-knowledge/compare/v2026.11.2...482b3ed)
+
+## v2026.11.2 (2026-11-12)
 
 #### New features
 
@@ -10,6 +25,14 @@
   FreesearchR knowledgebase as a general resoure for getting started in
   health data research
   ([f26b942](https://github.com/FreesearchR/FreesearchR-knowledge/tree/f26b9421af0b60ba1835e89c9e34339ca3fd8ab6))
+
+Full set of changes:
+[`v2026.11.1...v2026.11.2`](https://github.com/FreesearchR/FreesearchR-knowledge/compare/v2026.11.1...v2026.11.2)
+
+## v2026.11.1 (2026-11-07)
+
+#### New features
+
 - added more references for further reading
   ([bc20a9e](https://github.com/FreesearchR/FreesearchR-knowledge/tree/bc20a9e948121fceb29aa27ac0d43345dd60918f))
 - updated article on missingness
@@ -27,7 +50,7 @@
   ([470ba27](https://github.com/FreesearchR/FreesearchR-knowledge/tree/470ba273e3713c1aaff0574cd14b7b4a2ce24867))
 
 Full set of changes:
-[`v25.11.1...f26b942`](https://github.com/FreesearchR/FreesearchR-knowledge/compare/v25.11.1...f26b942)
+[`v25.11.1...v2026.11.1`](https://github.com/FreesearchR/FreesearchR-knowledge/compare/v25.11.1...v2026.11.1)
 
 ## v25.11.1 (2025-11-28)
 
