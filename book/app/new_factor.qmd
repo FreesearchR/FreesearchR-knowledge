@@ -1,0 +1,41 @@
+---
+title: "Creating a new factor"
+format: html
+---
+
+```{r setup}
+#| echo: false
+#| include: false
+library(FreesearchR)
+i18n_path <- system.file("translations", package = "FreesearchR")
+i18n <- shiny.i18n::Translator$new(translation_csvs_path = i18n_path)
+i18n$set_translation_language("en")
+```
+
+## Creating a new factor or categorical variable
+
+When handling data, new categorical (factor) variables can be created from other variables by reducing or cutting the variables. This data reduction is performed by different cutting functions. 
+
+In the "Prepare -> Edit and create data" sub-pane, you can click "New factor" to open a pop-over window for creating new categorical variables. Below is an overview of the different functions to create new variables and for which data classes they are available:
+
+```{r}
+cut_methods() |> purrr::imap(\(.x,.i){
+  # browser()
+  # c(.i,.x[[1]],FreesearchR:::sentence_paste(.x[[2]]))
+  dplyr::bind_cols(
+    .i,
+    .x[[1]],
+    FreesearchR:::sentence_paste(.x[[2]]),
+    .name_repair = "unique_quiet")
+  }) |> 
+  dplyr::bind_rows() |> 
+  setNames(
+    c(
+      "Cutting type",
+      "Short description",
+      "Available for the these classes")
+    ) |>
+  knitr::kable()
+```
+
+Other data binning or transformation can also be made. In the 

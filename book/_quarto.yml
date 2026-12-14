@@ -14,6 +14,7 @@ book:
         - app/app.qmd
         - app/videos.qmd
         - app/data_types.qmd
+        - app/new_factor.qmd
         - app/visuals.qmd
         - qa/qa.qmd
     - part: "Background and data considerations"
@@ -47,6 +48,8 @@ bibliography: references.bib
 
 format:
   html:
+    include-in-header: 
+      text: <script defer src="https://stats.freesearchr.org/script.js" data-website-id="f88e8eed-2d88-428b-ad2b-2dd028437a7d"></script>
     theme:
       - cosmo
       - brand

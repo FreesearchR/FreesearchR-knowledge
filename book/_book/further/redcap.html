@@ -7,7 +7,7 @@
 <meta charset="utf-8">
 <meta name="generator" content="quarto-1.9.38">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
-<title>12  Using R for REDCap – FreesearchR knowledge base</title>
+<title>13  Using R for REDCap – FreesearchR knowledge base</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -57,7 +57,7 @@ ul.task-list li input[type="checkbox"] {
     "search-submit-button-title": "Submit",
     "search-label": "Search"
   }
-}</script>
+}</script><script defer src="https://stats.freesearchr.org/script.js" data-website-id="f88e8eed-2d88-428b-ad2b-2dd028437a7d"></script>
 </head>
 <body class="nav-sidebar floating quarto-light">
 
@@ -68,7 +68,7 @@ ul.task-list li input[type="checkbox"] {
       </button>
         <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb">
 <li class="breadcrumb-item"><a href="../further/training.html">Going even further with R</a></li>
-<li class="breadcrumb-item"><a href="../further/redcap.html"><span class="chapter-number">12</span>  <span class="chapter-title">Using R for REDCap</span></a></li>
+<li class="breadcrumb-item"><a href="../further/redcap.html"><span class="chapter-number">13</span>  <span class="chapter-title">Using R for REDCap</span></a></li>
 </ol></nav><a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
       <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
@@ -127,14 +127,20 @@ ul.task-list li input[type="checkbox"] {
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
+  <a href="../app/new_factor.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>  <span class="chapter-title">Creating a new factor</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
   <a href="../app/visuals.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">4</span>  <span class="chapter-title">Options for data visuals</span></span></a>
+ <span class="menu-text"><span class="chapter-number">5</span>  <span class="chapter-title">Options for data visuals</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../qa/qa.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">5</span>  <span class="chapter-title">Questions and answers</span></span></a>
+ <span class="menu-text"><span class="chapter-number">6</span>  <span class="chapter-title">Questions and answers</span></span></a>
   </div>
 </li>
       </ul>
@@ -151,13 +157,13 @@ ul.task-list li input[type="checkbox"] {
 <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../background/missingness.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">6</span>  <span class="chapter-title">Missingness</span></span></a>
+ <span class="menu-text"><span class="chapter-number">7</span>  <span class="chapter-title">Missingness</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../background/messy_tidy.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">7</span>  <span class="chapter-title">Clean, structured data</span></span></a>
+ <span class="menu-text"><span class="chapter-number">8</span>  <span class="chapter-title">Clean, structured data</span></span></a>
   </div>
 </li>
       </ul>
@@ -174,13 +180,13 @@ ul.task-list li input[type="checkbox"] {
 <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../cases/case_trial.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">8</span>  <span class="chapter-title">Randomised clinical trial in stroke</span></span></a>
+ <span class="menu-text"><span class="chapter-number">9</span>  <span class="chapter-title">Randomised clinical trial in stroke</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../cases/case_overlapping_measures.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">9</span>  <span class="chapter-title">Overlapping measures</span></span></a>
+ <span class="menu-text"><span class="chapter-number">10</span>  <span class="chapter-title">Overlapping measures</span></span></a>
   </div>
 </li>
       </ul>
@@ -197,19 +203,19 @@ ul.task-list li input[type="checkbox"] {
 <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../further/training.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">10</span>  <span class="chapter-title">Training</span></span></a>
+ <span class="menu-text"><span class="chapter-number">11</span>  <span class="chapter-title">Training</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../further/study.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">11</span>  <span class="chapter-title">Studying and references</span></span></a>
+ <span class="menu-text"><span class="chapter-number">12</span>  <span class="chapter-title">Studying and references</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../further/redcap.html" class="sidebar-item-text sidebar-link active">
- <span class="menu-text"><span class="chapter-number">12</span>  <span class="chapter-title">Using R for REDCap</span></span></a>
+ <span class="menu-text"><span class="chapter-number">13</span>  <span class="chapter-title">Using R for REDCap</span></span></a>
   </div>
 </li>
       </ul>
@@ -226,13 +232,13 @@ ul.task-list li input[type="checkbox"] {
 <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../background/presentations.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">13</span>  <span class="chapter-title">Presentations</span></span></a>
+ <span class="menu-text"><span class="chapter-number">14</span>  <span class="chapter-title">Presentations</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../background/community.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">14</span>  <span class="chapter-title">A community</span></span></a>
+ <span class="menu-text"><span class="chapter-number">15</span>  <span class="chapter-title">A community</span></span></a>
   </div>
 </li>
       </ul>
@@ -262,16 +268,16 @@ ul.task-list li input[type="checkbox"] {
         <nav id="TOC" role="doc-toc" class="toc-active"><h2 id="toc-title">Table of contents</h2>
    
   <ul>
-<li><a href="#getting-started-using-redcap" id="toc-getting-started-using-redcap" class="nav-link active" data-scroll-target="#getting-started-using-redcap"><span class="header-section-number">12.1</span> Getting started using REDCap?</a></li>
+<li><a href="#getting-started-using-redcap" id="toc-getting-started-using-redcap" class="nav-link active" data-scroll-target="#getting-started-using-redcap"><span class="header-section-number">13.1</span> Getting started using REDCap?</a></li>
   </ul></nav>
 </div>
 <!-- main -->
 <main class="content" id="quarto-document-content"><header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb">
 <li class="breadcrumb-item"><a href="../further/training.html">Going even further with R</a></li>
-<li class="breadcrumb-item"><a href="../further/redcap.html"><span class="chapter-number">12</span>  <span class="chapter-title">Using R for REDCap</span></a></li>
+<li class="breadcrumb-item"><a href="../further/redcap.html"><span class="chapter-number">13</span>  <span class="chapter-title">Using R for REDCap</span></a></li>
 </ol></nav><div class="quarto-title">
 <h1 class="title">
-<span class="chapter-number">12</span>  <span class="chapter-title">Using R for REDCap</span>
+<span class="chapter-number">13</span>  <span class="chapter-title">Using R for REDCap</span>
 </h1>
 </div>
 
@@ -286,8 +292,8 @@ ul.task-list li input[type="checkbox"] {
   
 
 
-</header><section id="getting-started-using-redcap" class="level2" data-number="12.1"><h2 data-number="12.1" class="anchored" data-anchor-id="getting-started-using-redcap">
-<span class="header-section-number">12.1</span> Getting started using REDCap?</h2>
+</header><section id="getting-started-using-redcap" class="level2" data-number="13.1"><h2 data-number="13.1" class="anchored" data-anchor-id="getting-started-using-redcap">
+<span class="header-section-number">13.1</span> Getting started using REDCap?</h2>
 <p>REDCap is a very popular tool in many health research centers around the world. The <a href="https://agdamsbo.github.io/REDCapCAST/">REDCapCAST</a> package provides great tools for migrating data to REDCap and to exporting data to <strong>R</strong>.</p>
 
 
@@ -692,12 +698,12 @@ ul.task-list li input[type="checkbox"] {
   });
   </script><nav class="page-navigation"><div class="nav-page nav-page-previous">
       <a href="../further/study.html" class="pagination-link" aria-label="Studying and references">
-        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">11</span>  <span class="chapter-title">Studying and references</span></span>
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">12</span>  <span class="chapter-title">Studying and references</span></span>
       </a>          
   </div>
   <div class="nav-page nav-page-next">
       <a href="../background/presentations.html" class="pagination-link" aria-label="Presentations">
-        <span class="nav-page-text"><span class="chapter-number">13</span>  <span class="chapter-title">Presentations</span></span> <i class="bi bi-arrow-right-short"></i>
+        <span class="nav-page-text"><span class="chapter-number">14</span>  <span class="chapter-title">Presentations</span></span> <i class="bi bi-arrow-right-short"></i>
       </a>
   </div>
 </nav>
