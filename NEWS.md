@@ -2,7 +2,19 @@
 
 # FreesearchR-knowledge NEWS
 
-## Unreleased (2026-12-14)
+## Unreleased (2026-12-15)
+
+#### Bug fixes
+
+- dont echo code in new factor page
+  ([f6668e9](https://github.com/FreesearchR/FreesearchR-knowledge/tree/f6668e9ede2430654eb6559fd65f65fce409a9d3))
+- added cname for new page
+  ([d96ae84](https://github.com/FreesearchR/FreesearchR-knowledge/tree/d96ae84e93336acf8ec2b38356bc18d3735b061d))
+
+Full set of changes:
+[`v2026.12.1...2774afd`](https://github.com/FreesearchR/FreesearchR-knowledge/compare/v2026.12.1...2774afd)
+
+## v2026.12.1 (2026-12-14)
 
 #### New features
 
@@ -15,7 +27,7 @@
   ([482b3ed](https://github.com/FreesearchR/FreesearchR-knowledge/tree/482b3edcedf612ff946c89b9de54a8ce44295374))
 
 Full set of changes:
-[`v2026.11.2...482b3ed`](https://github.com/FreesearchR/FreesearchR-knowledge/compare/v2026.11.2...482b3ed)
+[`v2026.11.2...v2026.12.1`](https://github.com/FreesearchR/FreesearchR-knowledge/compare/v2026.11.2...v2026.12.1)
 
 ## v2026.11.2 (2026-11-12)
 
