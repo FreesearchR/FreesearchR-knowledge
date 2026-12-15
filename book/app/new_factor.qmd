@@ -19,6 +19,7 @@ When handling data, new categorical (factor) variables can be created from other
 In the "Prepare -> Edit and create data" sub-pane, you can click "New factor" to open a pop-over window for creating new categorical variables. Below is an overview of the different functions to create new variables and for which data classes they are available:
 
 ```{r}
+#| echo: false
 cut_methods() |> purrr::imap(\(.x,.i){
   # browser()
   # c(.i,.x[[1]],FreesearchR:::sentence_paste(.x[[2]]))
