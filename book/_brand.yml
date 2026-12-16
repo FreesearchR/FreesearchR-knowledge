@@ -46,3 +46,8 @@ defaults:
       revealjs:
   shiny:
     # shiny specific settings
+
+logo:
+  small: logos/favicon.png
+  medium: logos/FreesearchR-logo.png
+  # large: logos/full-logo.svg
