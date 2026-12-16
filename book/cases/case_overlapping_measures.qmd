@@ -2,19 +2,17 @@
 title: "Overlapping measures"
 ---
 
-## Overlapping measures
-
-For the following case study on using the FreesearchR tool, the following article will be used as an example: @damsbo2020.
+For the following case study on using the FreesearchR tool, the following article will be used as an example: “Predictors for Wellbeing and Characteristics of Mental Health After Stroke.” [@damsbo2020].
 
 This article includes a table of baseline characteristics, a regression table and an Euler plot of overlapping markers of poor mental health after stroke. Based on an anonymised dataset, the basics of each of these elements will be recreated in the following.
 
-### The Euler plot
+## The Euler plot
 
 The Euler plot is an area-accurate plot of overlapping features. This can be used to visualise how patients suffer from several diseases or how symptoms of mental health are overlapping.
 
 Plotting the Euler plot is based on dichotomised categorical variables (2 levels). In the FreesearchR app, categorical variables can be created from continuous data.
 
-### Load the data
+## Load the data
 
 Start of by launching the [***FreesearchR*** app (click this link)](https://app.freesearchr.org).
 
@@ -27,11 +25,11 @@ This should load the data, and you can press the "Quick overview" to preview the
 
 In the section "Select variables for final import", you can decide to set a missingness threshold and specify variables to initially include. Leaves these options at the default for now. For this exercise, just include all variables.
 
-### Baseline characteristics
+## Baseline characteristics
 
 See ["Baseline characteristics"](https://freesearchr.github.io/FreesearchR-knowledge/case_trial.html#trial_baseline) on how to create a baseline characteristics table.
 
-### Plotting
+## Plotting
 
 Now on to the plotting. I will start by showing how to visualise the overlapping features of hypertension, diabetes and living alone:
 
@@ -41,7 +39,7 @@ Now on to the plotting. I will start by showing how to visualise the overlapping
 4.  select "diabetes" and "cohabitation" as "Additional variables",
 5.  click "Plot".
 
-#### Creating categorical variables
+### Creating categorical variables
 
 If you want to create new dichotomous (2-level categorical) variables from continuous data, then follow the below steps (as an exaple the "mfi_6" variable will be used):
 
@@ -54,7 +52,7 @@ If you want to create new dichotomous (2-level categorical) variables from conti
 
 A new variable called "mfi_6_cut" is now created. Repeat the above steps for other variables you want to cut.
 
-#### (Re)ordering categorical variables
+### (Re)ordering categorical variables
 
 Some scoring systems are designed to have a higher score correspond to worse outcome and others are opposite. To specify the order of the categorical levels and allow for correct plotting with the Euler plot (the plots the first level), follow these steps:
 
@@ -62,7 +60,7 @@ Some scoring systems are designed to have a higher score correspond to worse out
 2.  order the levels with the first level at the top (drag in the small 3x3 dot grid to the left of the level names), and then
 3.  click "Update factor variable"
 
-### Now its time for experimentation
+## Now its time for experimentation
 
 1.  Try create categorical variables from the age variable to create a baseline table grouped by age below or above 70.
 2.  Create an Euler diagram of age (below/above 70), cohabitation and male sex.

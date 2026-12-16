@@ -14,8 +14,6 @@ i18n <- shiny.i18n::Translator$new(translation_csvs_path = i18n_path)
 i18n$set_translation_language("en")
 ```
 
-## Basic visualisations
-
 The goal of ***FreesearchR*** is to keep things simple. Visuals can get very complicated. We provide a selection of plots, that helps visualise typical clinical and will be enough for most use cases, and for publishing to most journals.
 
 If you want to go further, have a look at these sites with suggestions and sample code for data plotting:
@@ -27,7 +25,7 @@ If you want to go further, have a look at these sites with suggestions and sampl
 -   [graphics principles](https://graphicsprinciples.github.io/): Easy to follow recommendations for clear visuals. 
 
 
-### Available plots
+## Available plots
 
 Below are the available plot types listed.
 

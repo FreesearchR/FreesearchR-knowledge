@@ -4,11 +4,9 @@ format: html
 date: 2025-11-28
 ---
 
-## Introduction videos
-
 In addition to the written introduction and instructions on the FreesearchR app collected in this book, instructional videos are also created and published. These videos are purely intended for educational purposes and are embedded below.
 
-### Loadning data
+## Loadning data
 
 In this video, loading data from several sources are demonstrated.
 
@@ -21,7 +19,7 @@ This includes
 
 {{< video https://www.youtube.com/watch?v=WZT20zmHGYw >}}
 
-### Overview and filters
+## Overview and filters
 
 - Data overview
 - Browsing observations
@@ -30,7 +28,7 @@ This includes
 
 {{< video https://www.youtube.com/watch?v=9G5chZvb-yc >}}
 
-### Data evaluation
+## Data evaluation
 
 - Create table of variable characteristics
 - Evaluate variable correlations
@@ -39,7 +37,7 @@ This includes
 
 {{< video https://www.youtube.com/watch?v=q38ILm_1vuk >}}
 
-### Future videos
+## Future videos
 
 More videos are planned to cover other options in the app including: data modifications, visuals, exporting code and installing locally to run from R
 

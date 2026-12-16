@@ -37,6 +37,7 @@ ul.task-list li input[type="checkbox"] {
 <meta name="quarto:offset" content="../">
 <link href="../cases/case_trial.en.html" rel="next">
 <link href="../background/missingness.en.html" rel="prev">
+<link href="../logos/favicon.png" rel="icon" type="image/png">
 <script src="../site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
 <script src="../site_libs/quarto-html/popper.min.js"></script>
@@ -105,7 +106,11 @@ ul.task-list li input[type="checkbox"] {
 <div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
 <!-- sidebar -->
   <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
-    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header sidebar-header-stacked">
+      <a href="../index.html" class="sidebar-logo-link">
+      <img src="../logos/FreesearchR-logo.png" alt="" class="sidebar-logo light-content py-0 d-lg-inline d-none">
+      <img src="../logos/FreesearchR-logo.png" alt="" class="sidebar-logo dark-content py-0 d-lg-inline d-none">
+      </a>
     <div class="sidebar-title mb-0 py-0">
       <a href="../">FreesearchR knowledge base</a> 
     </div>
@@ -290,14 +295,8 @@ ul.task-list li input[type="checkbox"] {
 </nav>
 <div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-        <nav id="TOC" role="doc-toc" class="toc-active">
-    <h2 id="toc-title">Table of contents</h2>
-   
-  <ul>
-  <li><a href="#clean-and-structured-data" id="toc-clean-and-structured-data" class="nav-link active" data-scroll-target="#clean-and-structured-data"><span class="header-section-number">8.1</span> Clean and structured data</a></li>
-  </ul>
-</nav>
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
+        
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content">
@@ -321,13 +320,10 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<section id="clean-and-structured-data" class="level2" data-number="8.1">
-<h2 data-number="8.1" class="anchored" data-anchor-id="clean-and-structured-data"><span class="header-section-number">8.1</span> Clean and structured data</h2>
 <p>The <strong><em>FreesearchR</em></strong> app requires clean, tidy data. This means that data should be supplied in a spread-sheet style format or collected in an electronical response form like the REDCap tool, which can export data in the required format, or directly to <strong><em>FreesearchR</em></strong> through the API-tool.</p>
 <p>If you are collecting data in a spreadsheet (like Excel, LibreOffice or similar), you have the responsibility to collect data in a structured way. This means each row represents an observation with with an ID in the first column. Each column should contain of the same type and formatted in the same way across observations. Usually this is very intuitive, but especially collecting data and time data usually creates issues, so pay special attention in that case.</p>
 
 
-</section>
 
 </main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">

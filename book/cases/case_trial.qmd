@@ -3,15 +3,13 @@ title: "Randomised clinical trial in stroke"
 format: html
 ---
 
-## A clinical trial on neuroprotection in stroke
-
 This case study will be based on the study "Neuroregeneration and Vascular Protection by Citalopram in Acute Ischemic Stroke (TALOS)".[@kraglund2018]
 
 We will not be able to include all data from this trial, but key tables and figures based on annonymised data from the trial included in the ***FreesearchR*** app will be used. These data are published for educational purposes in the "stRoke" package, which also includes a few tools for clinical stroke trials.[@damsbo2023]
 
 The TALOS trial was a randomised trial, with a predefined analysis plan and a published protocol.[@kraglund2015] As the trial was randomised, the main analyses where
 
-### Load the data
+## Load the data
 
 Start of by launching the [***FreesearchR*** app (click this link)](https://app.freesearchr.org).
 
@@ -24,7 +22,7 @@ This should load the data, and you can press the "Quick overview" to preview the
 
 In the section "Select variables for final import", you can decide to set a missingness threshold and specify variables to initially include. Leaves these options at the default for now. For this exercise, just include all variables.
 
-### Baseline characteristics {#trial_baseline}
+## Baseline characteristics {#trial_baseline}
 
 Having loaded the relevant dataset, we will go straight to generating a classic table for overview of the variables, typically what is included in papers as a Table 1.
 
@@ -46,7 +44,7 @@ The table can be exported in a document format.
 
 This will generate the report and it will get downloaded to your device. Find it in your downloads folder.
 
-### Visualise the classic outcome
+## Visualise the classic outcome
 
 The modified Rankin Scale (mRS) score has been used as the main outcome for a large number stroke trials.[@tissuep1995; @berkhemer2015; @blauenfeldt2023] The TALOS trial also used the mRS, but did not include a graph to show the distribution. Let's create that graph now then:
 
@@ -64,7 +62,7 @@ To export the plot
 
 Open the plot locally to verify the results.
 
-### Now its time for experimentation
+## Now its time for experimentation
 
 The above instructions are intended to introduce some of the functionality of the FreesearchR app. Please review the sections to experiment to explore the functions, but also to explore the data you are using. Here are some questions to think about:
 

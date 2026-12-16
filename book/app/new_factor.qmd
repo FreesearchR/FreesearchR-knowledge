@@ -12,8 +12,6 @@ i18n <- shiny.i18n::Translator$new(translation_csvs_path = i18n_path)
 i18n$set_translation_language("en")
 ```
 
-## Creating a new factor or categorical variable
-
 When handling data, new categorical (factor) variables can be created from other variables by reducing or cutting the variables. This data reduction is performed by different cutting functions. 
 
 In the "Prepare -> Edit and create data" sub-pane, you can click "New factor" to open a pop-over window for creating new categorical variables. Below is an overview of the different functions to create new variables and for which data classes they are available:

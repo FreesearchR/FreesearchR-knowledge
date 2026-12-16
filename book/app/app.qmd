@@ -11,8 +11,6 @@ i18n <- shiny.i18n::Translator$new(translation_csvs_path = i18n_path)
 i18n$set_translation_language("en")
 ```
 
-# Getting started with ***FreesearchR***
-
 Below is a simple walk-trough and basic descriptions on the different features of the ***FreesearchR*** app.
 
 ## Launching
@@ -28,7 +26,7 @@ FreesearchR::launch_FreesearchR()
 
 As a small note, a standalone Windows app version is on the drawing board as well, but no time frame is currently available.
 
-## Get started
+## First steps
 
 Once in the app, get started by loading your data. You have three options available for importing data: file upload, REDCap server export and local or sample data.
 
@@ -81,6 +79,10 @@ Create a classical baseline characteristics table with optional data stratificat
 ### Correlation matrix
 
 Visualise variable correlations and get suggestions to exclude highly correlated variables.
+
+### Missings
+
+This subpanel allows basic analyses of missing observations. I the side panel two different approaches can be chosen: missings across predictors/variables or difference in predictors/variables across missing status in a selected outcome variable.
 
 ## Visuals
 
@@ -163,3 +165,9 @@ Export the modified dataset in different formats.
 ### Code
 
 See all the code snippets from the different steps in your data evaluation.
+
+### Validation messages
+
+Across all panels, validation messages are printed to prompt the user to consider consequences of analysis choices.
+
+All validation messages are shown in the last panel to consider before download. 
