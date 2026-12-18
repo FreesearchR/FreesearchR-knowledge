@@ -2,6 +2,18 @@
 
 # FreesearchR-knowledge NEWS
 
+## v2026.12.3 (2026-12-18)
+
+#### Bug fixes
+
+- slight descr rewording
+  ([27cc695](https://github.com/FreesearchR/FreesearchR-knowledge/tree/27cc695c04c4c4af8244340ff9a063206cc59d33))
+- refined tagging and force latest
+  ([6d00734](https://github.com/FreesearchR/FreesearchR-knowledge/tree/6d00734a0bb47e976f8d95a19aacea8e3bb79722))
+
+Full set of changes:
+[`v2026.12.2...v2026.12.3`](https://github.com/FreesearchR/FreesearchR-knowledge/compare/v2026.12.2...v2026.12.3)
+
 ## v2026.12.2 (2026-12-18)
 
 #### New features
