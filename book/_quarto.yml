@@ -16,7 +16,8 @@ book:
         - app/data_types.qmd
         - app/new_factor.qmd
         - app/visuals.qmd
-        - qa/qa.qmd
+        - app/advanced.qmd
+    - qa/qa.qmd
     - part: "Background and data considerations"
       chapters: 
         - background/missingness.qmd

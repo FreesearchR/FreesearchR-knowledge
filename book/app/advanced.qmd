@@ -1,0 +1,46 @@
+---
+title: "Advanced use of FreesearchR"
+format: html
+number-sections: true
+crossref:
+  chapters: true
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE,eval = TRUE)
+library(FreesearchR)
+i18n_path <- system.file("translations", package = "FreesearchR")
+i18n <- shiny.i18n::Translator$new(translation_csvs_path = i18n_path)
+i18n$set_translation_language("en")
+```
+
+The foundations for a more advanced use and deployment of the FreesearchR app has been built in. More options will come, but currently this includes options to launch with a pre-specified data set, data size guardrails or pre-specified default missingness cut-off.
+
+## Deploy with Docker Compose {#deploy-docker}
+
+You can deploy **FreesearchR** using Docker Compose using the compose file below. All available environment variables are included.
+
+A data folder can be mounted to `/app/data` to automatically load supported file types (`.csv`, `.tsv`, `.txt`, `.xls`, `.xlsx`, `.ods`, `.dta`, `.rds`) at startup.
+
+To mount a local data folder, add a `volumes` entry to your `docker-compose.yml` file:
+
+``` yaml
+services:
+  freesearchr:
+    image: ghcr.io/agdamsbo/freesearchr:latest
+    volumes:
+      - ./data:/app/data:ro
+    environment:
+      - INCLUDE_GLOBALENV=FALSE
+      - MISSINGNESS_CUTOFF=30
+      - DATA_LIMIT_DEFAULT=10000
+      - DATA_LIMIT_UPPER=100000
+      - DATA_LIMIT_LOWER=1
+    ports:
+      - '3838:3838'
+    restart: on-failure
+```
+
+- The `:ro` flag mounts the folder as **read-only**, preventing the app from modifying your original data files.
+
+- If no volume is mounted, the app will start without any preloaded datasets.

@@ -1,6 +1,9 @@
 ---
 title: "Understanding data types"
 format: html
+number-sections: true
+crossref:
+  chapters: true
 ---
 
 ```{r setup}

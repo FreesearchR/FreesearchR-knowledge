@@ -28,6 +28,7 @@ babelquarto::render_book(
 ##
 ## Update version in DESCRIPTION
 ## Run script below to update NEWS.md
+## Push all commits
 ## Release latest version
 
 library(autonewsmd)
@@ -44,8 +45,7 @@ library(autonewsmd)
   an$generate()
   an$write(force = TRUE)
   git2r::add(path = "NEWS.md")
-  git2r::commit(message = paste("docs: news for",latest_tag))
-  # git2r::push()
+  git2r::commit(message = paste("docs: news for", latest_tag))
 }
 
 # pak::pak("usethis")

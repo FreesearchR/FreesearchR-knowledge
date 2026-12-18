@@ -5,6 +5,9 @@ formats:
     execute:
       echo: false
       include: false
+number-sections: true
+crossref:
+  chapters: true
 ---
 
 ```{r setup}

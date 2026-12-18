@@ -1,6 +1,9 @@
 ---
 title: "Creating a new factor"
 format: html
+number-sections: true
+crossref:
+  chapters: true
 ---
 
 ```{r setup}

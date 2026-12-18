@@ -1,5 +1,8 @@
 ---
 title: "start"
 format: html
+number-sections: true
+crossref:
+  chapters: true
 ---
 
