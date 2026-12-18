@@ -15,7 +15,7 @@ Below is a simple walk-trough and basic descriptions on the different features o
 
 ## Launching
 
-The easiest way to get started is to launch [the onlie version of the app (click this link)](https://app.freesearchr.org/). Please be aware not to upload sensitive data in this version as data security can not be guaranteed in this online environment. The app can easily be run from *R* on your own computer by running the code below ([read more on running locally here](https://agdamsbo.github.io/FreesearchR/#run-locally-on-your-own-machine)):
+The easiest way to get started is to launch [the onlie version of the app (click this link)](https://app.freesearchr.org/). Please be aware not to upload sensitive data in this version as data security can not be guaranteed in this online environment. The app can easily be run from ***R*** on your own computer by running the code below ([read more on running locally here](https://agdamsbo.github.io/FreesearchR/#run-locally-on-your-own-machine)):
 
 ```{r eval = FALSE}
 require("pak")
@@ -24,7 +24,34 @@ library(FreesearchR)
 FreesearchR::launch_FreesearchR()
 ```
 
-As a small note, a standalone Windows app version is on the drawing board as well, but no time frame is currently available.
+As a small note, a standalone Windows app version is on the drawing board as well, but no time frame is currently available. 
+
+### Advanced use
+
+For advanced users, you can deploy **FreesearchR** using Docker. A data folder can be mounted to `/app/data` to automatically load supported file types (`.csv`, `.tsv`, `.txt`, `.xls`, `.xlsx`, `.ods`, `.dta`, `.rds`) at startup.
+
+To mount a local data folder, add a `volumes` entry to your `docker-compose.yml` file:
+
+``` yaml
+services:
+  shiny:
+    image: ghcr.io/agdamsbo/freesearchr:latest
+    volumes:
+      - ./data:/app/data:ro
+    environment:
+      - INCLUDE_GLOBALENV=FALSE
+      - MISSINGNESS_CUTOFF=30
+      - DATA_LIMIT_DEFAULT=10000
+      - DATA_LIMIT_UPPER=100000
+      - DATA_LIMIT_LOWER=1
+    ports:
+      - '3838:3838'
+    restart: on-failure
+```
+
+-   The `:ro` flag mounts the folder as **read-only**, preventing the app from modifying your original data files.
+
+-   If no volume is mounted, the app will start without any preloaded datasets.
 
 ## First steps
 

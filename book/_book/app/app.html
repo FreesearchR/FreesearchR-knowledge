@@ -310,7 +310,12 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
         <nav id="TOC" role="doc-toc" class="toc-active"><h2 id="toc-title">Table of contents</h2>
    
   <ul>
-<li><a href="#launching" id="toc-launching" class="nav-link active" data-scroll-target="#launching"><span class="header-section-number">1.1</span> Launching</a></li>
+<li>
+<a href="#launching" id="toc-launching" class="nav-link active" data-scroll-target="#launching"><span class="header-section-number">1.1</span> Launching</a>
+  <ul class="collapse">
+<li><a href="#advanced-use" id="toc-advanced-use" class="nav-link" data-scroll-target="#advanced-use"><span class="header-section-number">1.1.1</span> Advanced use</a></li>
+  </ul>
+</li>
   <li>
 <a href="#first-steps" id="toc-first-steps" class="nav-link" data-scroll-target="#first-steps"><span class="header-section-number">1.2</span> First steps</a>
   <ul class="collapse">
@@ -378,7 +383,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </header><p>Below is a simple walk-trough and basic descriptions on the different features of the <strong><em>FreesearchR</em></strong> app.</p>
 <section id="launching" class="level2" data-number="1.1"><h2 data-number="1.1" class="anchored" data-anchor-id="launching">
 <span class="header-section-number">1.1</span> Launching</h2>
-<p>The easiest way to get started is to launch <a href="https://app.freesearchr.org/">the onlie version of the app (click this link)</a>. Please be aware not to upload sensitive data in this version as data security can not be guaranteed in this online environment. The app can easily be run from <em>R</em> on your own computer by running the code below (<a href="https://agdamsbo.github.io/FreesearchR/#run-locally-on-your-own-machine">read more on running locally here</a>):</p>
+<p>The easiest way to get started is to launch <a href="https://app.freesearchr.org/">the onlie version of the app (click this link)</a>. Please be aware not to upload sensitive data in this version as data security can not be guaranteed in this online environment. The app can easily be run from <strong><em>R</em></strong> on your own computer by running the code below (<a href="https://agdamsbo.github.io/FreesearchR/#run-locally-on-your-own-machine">read more on running locally here</a>):</p>
 <div class="cell">
 <div class="code-copy-outer-scaffold">
 <div class="sourceCode cell-code" id="cb1"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="fu">require</span>(<span class="st">"pak"</span>)</span>
@@ -389,7 +394,31 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </div>
 </div>
 <p>As a small note, a standalone Windows app version is on the drawing board as well, but no time frame is currently available.</p>
-</section><section id="first-steps" class="level2" data-number="1.2"><h2 data-number="1.2" class="anchored" data-anchor-id="first-steps">
+<section id="advanced-use" class="level3" data-number="1.1.1"><h3 data-number="1.1.1" class="anchored" data-anchor-id="advanced-use">
+<span class="header-section-number">1.1.1</span> Advanced use</h3>
+<p>For advanced users, you can deploy <strong>FreesearchR</strong> using Docker. A data folder can be mounted to <code>/app/data</code> to automatically load supported file types (<code>.csv</code>, <code>.tsv</code>, <code>.txt</code>, <code>.xls</code>, <code>.xlsx</code>, <code>.ods</code>, <code>.dta</code>, <code>.rds</code>) at startup.</p>
+<p>To mount a local data folder, add a <code>volumes</code> entry to your <code>docker-compose.yml</code> file:</p>
+<div class="code-copy-outer-scaffold">
+<div class="sourceCode" id="cb2"><pre class="sourceCode yaml code-with-copy"><code class="sourceCode yaml"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="fu">services</span><span class="kw">:</span></span>
+<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">shiny</span><span class="kw">:</span></span>
+<span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a><span class="at">    </span><span class="fu">image</span><span class="kw">:</span><span class="at"> ghcr.io/agdamsbo/freesearchr:latest</span></span>
+<span id="cb2-4"><a href="#cb2-4" aria-hidden="true" tabindex="-1"></a><span class="at">    </span><span class="fu">volumes</span><span class="kw">:</span></span>
+<span id="cb2-5"><a href="#cb2-5" aria-hidden="true" tabindex="-1"></a><span class="at">      </span><span class="kw">-</span><span class="at"> ./data:/app/data:ro</span></span>
+<span id="cb2-6"><a href="#cb2-6" aria-hidden="true" tabindex="-1"></a><span class="at">    </span><span class="fu">environment</span><span class="kw">:</span></span>
+<span id="cb2-7"><a href="#cb2-7" aria-hidden="true" tabindex="-1"></a><span class="at">      </span><span class="kw">-</span><span class="at"> INCLUDE_GLOBALENV=FALSE</span></span>
+<span id="cb2-8"><a href="#cb2-8" aria-hidden="true" tabindex="-1"></a><span class="at">      </span><span class="kw">-</span><span class="at"> MISSINGNESS_CUTOFF=30</span></span>
+<span id="cb2-9"><a href="#cb2-9" aria-hidden="true" tabindex="-1"></a><span class="at">      </span><span class="kw">-</span><span class="at"> DATA_LIMIT_DEFAULT=10000</span></span>
+<span id="cb2-10"><a href="#cb2-10" aria-hidden="true" tabindex="-1"></a><span class="at">      </span><span class="kw">-</span><span class="at"> DATA_LIMIT_UPPER=100000</span></span>
+<span id="cb2-11"><a href="#cb2-11" aria-hidden="true" tabindex="-1"></a><span class="at">      </span><span class="kw">-</span><span class="at"> DATA_LIMIT_LOWER=1</span></span>
+<span id="cb2-12"><a href="#cb2-12" aria-hidden="true" tabindex="-1"></a><span class="at">    </span><span class="fu">ports</span><span class="kw">:</span></span>
+<span id="cb2-13"><a href="#cb2-13" aria-hidden="true" tabindex="-1"></a><span class="at">      </span><span class="kw">-</span><span class="at"> </span><span class="st">'3838:3838'</span></span>
+<span id="cb2-14"><a href="#cb2-14" aria-hidden="true" tabindex="-1"></a><span class="at">    </span><span class="fu">restart</span><span class="kw">:</span><span class="at"> on-failure</span></span></code></pre></div>
+<button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button>
+</div>
+<ul>
+<li><p>The <code>:ro</code> flag mounts the folder as <strong>read-only</strong>, preventing the app from modifying your original data files.</p></li>
+<li><p>If no volume is mounted, the app will start without any preloaded datasets.</p></li>
+</ul></section></section><section id="first-steps" class="level2" data-number="1.2"><h2 data-number="1.2" class="anchored" data-anchor-id="first-steps">
 <span class="header-section-number">1.2</span> First steps</h2>
 <p>Once in the app, get started by loading your data. You have three options available for importing data: file upload, REDCap server export and local or sample data.</p>
 <p>After choosing a data source nad importing data, you can preview the basic data structure and missing observations, set a threshold to filter data by completeness and further manually specify variables to include for analyses.</p>

@@ -21,6 +21,17 @@
     ]
   },
   {
+    "objectID": "app/app.html#launching",
+    "href": "app/app.html#launching",
+    "title": "1  FreesearchR app intro",
+    "section": "",
+    "text": "1.1.1 Advanced use\nFor advanced users, you can deploy FreesearchR using Docker. A data folder can be mounted to /app/data to automatically load supported file types (.csv, .tsv, .txt, .xls, .xlsx, .ods, .dta, .rds) at startup.\nTo mount a local data folder, add a volumes entry to your docker-compose.yml file:\nservices:\n  shiny:\n    image: ghcr.io/agdamsbo/freesearchr:latest\n    volumes:\n      - ./data:/app/data:ro\n    environment:\n      - INCLUDE_GLOBALENV=FALSE\n      - MISSINGNESS_CUTOFF=30\n      - DATA_LIMIT_DEFAULT=10000\n      - DATA_LIMIT_UPPER=100000\n      - DATA_LIMIT_LOWER=1\n    ports:\n      - '3838:3838'\n    restart: on-failure\n\nThe :ro flag mounts the folder as read-only, preventing the app from modifying your original data files.\nIf no volume is mounted, the app will start without any preloaded datasets.",
+    "crumbs": [
+      "Using the FreesearchR app",
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>FreesearchR app intro</span>"
+    ]
+  },
+  {
     "objectID": "app/app.html#first-steps",
     "href": "app/app.html#first-steps",
     "title": "1  FreesearchR app intro",

@@ -2,17 +2,26 @@
 
 # FreesearchR-knowledge NEWS
 
-## Unreleased (2026-12-15)
+## Unreleased (2026-12-16)
+
+#### New features
+
+- added logo through \_brand.yml
+  ([266afcd](https://github.com/FreesearchR/FreesearchR-knowledge/tree/266afcdee21854be5f47dfaa7f639bb50f2fc1bb))
+- added brand.yml to streamline with the FreesearchR app
+  ([1601f24](https://github.com/FreesearchR/FreesearchR-knowledge/tree/1601f24194167048311a8fa05025de39d48ad80a))
 
 #### Bug fixes
 
+- review of header levels.
+  ([4e4708d](https://github.com/FreesearchR/FreesearchR-knowledge/tree/4e4708d0990b2400ed1070ed6748d24df4b57ec2))
 - dont echo code in new factor page
   ([f6668e9](https://github.com/FreesearchR/FreesearchR-knowledge/tree/f6668e9ede2430654eb6559fd65f65fce409a9d3))
 - added cname for new page
   ([d96ae84](https://github.com/FreesearchR/FreesearchR-knowledge/tree/d96ae84e93336acf8ec2b38356bc18d3735b061d))
 
 Full set of changes:
-[`v2026.12.1...2774afd`](https://github.com/FreesearchR/FreesearchR-knowledge/compare/v2026.12.1...2774afd)
+[`v2026.12.1...4e4708d`](https://github.com/FreesearchR/FreesearchR-knowledge/compare/v2026.12.1...4e4708d)
 
 ## v2026.12.1 (2026-12-14)
 
