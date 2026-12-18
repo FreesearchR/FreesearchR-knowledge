@@ -24,7 +24,7 @@ typography:
       source: google
   base:
     family: Montserrat
-    line-height: 1.2
+    line-height: 1.6
   headings:
     family: Public Sans
     weight: semi-bold
