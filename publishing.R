@@ -37,8 +37,8 @@ library(autonewsmd)
     gsub('Version: ', '', readLines(here::here('DESCRIPTION'))[3])
   )
 
-  ## Will overwrite if version was tagged already
-  git2r::tag(name = latest_tag, force = TRUE)
+  ## Will fail if already tagged; only run when new version is ready.
+  git2r::tag(name = latest_tag)
 
   an <- autonewsmd$new(repo_name = "FreesearchR-knowledge")
   an$generate()
