@@ -2,8 +2,7 @@ project:
   type: book
 
 book:
-  # site-url: https://knowledge.freesearchr.org
-  site-url: https://freesearchr.github.io/FreesearchR-knowledge/
+  site-url: https://kb.freesearchr.org/
   title: "FreesearchR knowledge base"
   author: "Andreas Gammelgaard Damsbo"
   date: "12/11/2026"
@@ -17,7 +16,6 @@ book:
         - app/new_factor.qmd
         - app/visuals.qmd
         - app/advanced.qmd
-    - qa/qa.qmd
     - part: "Background and data considerations"
       chapters: 
         - background/missingness.qmd
@@ -36,6 +34,7 @@ book:
         - background/presentations.qmd
         - background/community.qmd
   appendices:
+    - qa/qa.qmd
     - references.qmd
   page-footer: 
     left: "Copyright 2026, Andreas Gammelgaard Damsbo" 
