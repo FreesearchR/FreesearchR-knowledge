@@ -1,5 +1,5 @@
 ## Init book
-## 
+##
 
 # babelquarto::quarto_multilingual_book(
 #   parent_dir = ".",
@@ -15,27 +15,39 @@
 
 ## Rendering the multilanguage book
 # pak::pak("ropensci-review-tools/babelquarto")
-babelquarto::render_book(file.path(".", "book"),site_url = "https://knowledge.freesearchr.org/")
+babelquarto::render_book(
+  file.path(".", "book"),
+  site_url = "https://knowledge.freesearchr.org/"
+)
 
 
 ## Generating NEWS.md file
 # pak::pak("autonewsmd")
 
 ## STEPS
-## 
+##
 ## Update version in DESCRIPTION
 ## Run script below to update NEWS.md
 ## Release latest version
 
 library(autonewsmd)
-{git2r::tag(name = paste0("v",gsub('Version: ','',readLines(here::here('DESCRIPTION'))[3])))
-an <- autonewsmd$new(repo_name = "FreesearchR-knowledge")
-an$generate()
-an$write(force = TRUE)}
+{
+  latest_tag <- paste0(
+    "v",
+    gsub('Version: ', '', readLines(here::here('DESCRIPTION'))[3])
+  )
+
+  ## Will overwrite if version was tagged already
+  git2r::tag(name = latest_tag, force = TRUE)
+
+  an <- autonewsmd$new(repo_name = "FreesearchR-knowledge")
+  an$generate()
+  an$write(force = TRUE)
+}
 
 # pak::pak("usethis")
 usethis::use_github_release()
 ## On custom translations
-## 
+##
 ## See: https://quarto.org/docs/authoring/language.html#custom-translations
 ## And: https://docs.ropensci.org/babelquarto/articles/configuration.html

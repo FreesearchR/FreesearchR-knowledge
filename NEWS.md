@@ -2,7 +2,7 @@
 
 # FreesearchR-knowledge NEWS
 
-## Unreleased (2026-12-16)
+## v2026.12.2 (2026-12-18)
 
 #### New features
 
@@ -13,6 +13,8 @@
 
 #### Bug fixes
 
+- fixed auto NEWS.md writing script for correcting tagging of versions.
+  ([7dfb3ad](https://github.com/FreesearchR/FreesearchR-knowledge/tree/7dfb3ad3c9b547775bd19a44e370748416ea1a55))
 - review of header levels.
   ([4e4708d](https://github.com/FreesearchR/FreesearchR-knowledge/tree/4e4708d0990b2400ed1070ed6748d24df4b57ec2))
 - dont echo code in new factor page
@@ -21,7 +23,7 @@
   ([d96ae84](https://github.com/FreesearchR/FreesearchR-knowledge/tree/d96ae84e93336acf8ec2b38356bc18d3735b061d))
 
 Full set of changes:
-[`v2026.12.1...4e4708d`](https://github.com/FreesearchR/FreesearchR-knowledge/compare/v2026.12.1...4e4708d)
+[`v2026.12.1...v2026.12.2`](https://github.com/FreesearchR/FreesearchR-knowledge/compare/v2026.12.1...v2026.12.2)
 
 ## v2026.12.1 (2026-12-14)
 
