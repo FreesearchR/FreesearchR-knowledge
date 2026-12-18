@@ -31,8 +31,8 @@ babelquarto::render_book(
 ## Push all commits
 ## Release latest version
 
-library(autonewsmd)
 {
+library(autonewsmd)
   latest_tag <- paste0(
     "v",
     gsub('Version: ', '', readLines(here::here('DESCRIPTION'))[3])
