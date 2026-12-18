@@ -197,254 +197,256 @@
     ]
   },
   {
-    "objectID": "qa/qa.html",
-    "href": "qa/qa.html",
-    "title": "7  Questions and answers",
-    "section": "",
-    "text": "7.1 Questions and answers\nBelow we have collected some user questions and answers to help you get started with common tasks.",
-    "crumbs": [
-      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Questions and answers</span>"
-    ]
-  },
-  {
-    "objectID": "qa/qa.html#questions-and-answers",
-    "href": "qa/qa.html#questions-and-answers",
-    "title": "7  Questions and answers",
-    "section": "",
-    "text": "7.1.1 On summary statistics\n\nBut I want to ask a question I want to know to get summary statistics for numeric variable. So how I can get for this program?\n\nYou can find basic statistics mainly in two places. In the “Prepare” -&gt; “Overview and filter” you can click “Browse observations”. Here you can see basic statistics in the top row for each variable. In the “Evaluate” -&gt; “Characteristics” you can generate a table to see some additional details.\nIn the sidebar you can choose between “Minimal” or “Extensive” detail level.\n\n\n7.1.2 On data comparisons\n\nThen what about chi square value to see whether two categories related or not because I was seeing only correlation?\n\nWhen you generate characteristics table, you can choose in sidebar to stratify (or group) the table and then to compare the strata (groups). This will give you relevant comparisons.",
-    "crumbs": [
-      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Questions and answers</span>"
-    ]
-  },
-  {
     "objectID": "background/missingness.html",
     "href": "background/missingness.html",
-    "title": "8  Missingness",
+    "title": "7  Missingness",
     "section": "",
-    "text": "8.1 Further reading\nClinical data sets are (almost guaranteed) never complete. Understanding the missingness within the data is key to asserting which conclusions can be drawn from the collected data. The FreesearchR app includes key tools to evaluating missing observations in the data set. A more in-depth instructional video is being worked on. Until that is ready, have a look below for links to further reading.\nThe authors behind the {finalfit}-package have shared a very comprehensive article on what to do and think about missing observations in your data. Please have a look here.",
+    "text": "7.1 Further reading\nClinical data sets are (almost guaranteed) never complete. Understanding the missingness within the data is key to asserting which conclusions can be drawn from the collected data. The FreesearchR app includes key tools to evaluating missing observations in the data set. A more in-depth instructional video is being worked on. Until that is ready, have a look below for links to further reading.\nThe authors behind the {finalfit}-package have shared a very comprehensive article on what to do and think about missing observations in your data. Please have a look here.",
     "crumbs": [
       "Background and data considerations",
-      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Missingness</span>"
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Missingness</span>"
     ]
   },
   {
     "objectID": "background/messy_tidy.html",
     "href": "background/messy_tidy.html",
-    "title": "9  Clean, structured data",
+    "title": "8  Clean, structured data",
     "section": "",
     "text": "The FreesearchR app requires clean, tidy data. This means that data should be supplied in a spread-sheet style format or collected in an electronical response form like the REDCap tool, which can export data in the required format, or directly to FreesearchR through the API-tool.\nIf you are collecting data in a spreadsheet (like Excel, LibreOffice or similar), you have the responsibility to collect data in a structured way. This means each row represents an observation with with an ID in the first column. Each column should contain of the same type and formatted in the same way across observations. Usually this is very intuitive, but especially collecting data and time data usually creates issues, so pay special attention in that case.",
     "crumbs": [
       "Background and data considerations",
-      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Clean, structured data</span>"
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Clean, structured data</span>"
     ]
   },
   {
     "objectID": "cases/case_trial.html",
     "href": "cases/case_trial.html",
-    "title": "10  Randomised clinical trial in stroke",
+    "title": "9  Randomised clinical trial in stroke",
     "section": "",
-    "text": "10.1 Load the data\nThis case study will be based on the study “Neuroregeneration and Vascular Protection by Citalopram in Acute Ischemic Stroke (TALOS)”.(Kraglund et al. 2018)\nWe will not be able to include all data from this trial, but key tables and figures based on annonymised data from the trial included in the FreesearchR app will be used. These data are published for educational purposes in the “stRoke” package, which also includes a few tools for clinical stroke trials.(Damsbo 2023)\nThe TALOS trial was a randomised trial, with a predefined analysis plan and a published protocol.(Kraglund et al. 2015) As the trial was randomised, the main analyses where\nStart of by launching the FreesearchR app (click this link).\nThis should load the data, and you can press the “Quick overview” to preview the data classes and missing values.\nIn the section “Select variables for final import”, you can decide to set a missingness threshold and specify variables to initially include. Leaves these options at the default for now. For this exercise, just include all variables.",
+    "text": "9.1 Load the data\nThis case study will be based on the study “Neuroregeneration and Vascular Protection by Citalopram in Acute Ischemic Stroke (TALOS)”.(Kraglund et al. 2018)\nWe will not be able to include all data from this trial, but key tables and figures based on annonymised data from the trial included in the FreesearchR app will be used. These data are published for educational purposes in the “stRoke” package, which also includes a few tools for clinical stroke trials.(Damsbo 2023)\nThe TALOS trial was a randomised trial, with a predefined analysis plan and a published protocol.(Kraglund et al. 2015) As the trial was randomised, the main analyses where\nStart of by launching the FreesearchR app (click this link).\nThis should load the data, and you can press the “Quick overview” to preview the data classes and missing values.\nIn the section “Select variables for final import”, you can decide to set a missingness threshold and specify variables to initially include. Leaves these options at the default for now. For this exercise, just include all variables.",
     "crumbs": [
       "Case studies",
-      "<span class='chapter-number'>10</span>  <span class='chapter-title'>Randomised clinical trial in stroke</span>"
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Randomised clinical trial in stroke</span>"
     ]
   },
   {
     "objectID": "cases/case_trial.html#load-the-data",
     "href": "cases/case_trial.html#load-the-data",
-    "title": "10  Randomised clinical trial in stroke",
+    "title": "9  Randomised clinical trial in stroke",
     "section": "",
     "text": "Go to the “Get started” tab,\nunder “Choose your data source”, select “Local or sample data”,\nthen under “Select data source”, select “stRoke”, and\nthen under “Select a dataset”, select “trial”.",
     "crumbs": [
       "Case studies",
-      "<span class='chapter-number'>10</span>  <span class='chapter-title'>Randomised clinical trial in stroke</span>"
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Randomised clinical trial in stroke</span>"
     ]
   },
   {
     "objectID": "cases/case_trial.html#trial_baseline",
     "href": "cases/case_trial.html#trial_baseline",
-    "title": "10  Randomised clinical trial in stroke",
-    "section": "10.2 Baseline characteristics",
-    "text": "10.2 Baseline characteristics\nHaving loaded the relevant dataset, we will go straight to generating a classic table for overview of the variables, typically what is included in papers as a Table 1.\n\nClick the “Evaluate” panel and\nselect the “Characteristics” sub-panel in the dropdown.\n\nThis is the section, where the characteristics panel is generated.\nIn the sidebar\n\nUnder “Select variable to stratify baseline”, select “active” to stratify by active trial treatment, and\nthen click “Evaluate”, wait a second and have a look at the table generated.\n\nThe table can be exported in a document format.\n\nGo to the “Download” panel at the top,\nunder “Report”, choose the desired document format (MS Word or LibreOffice), and\nclick “Download report”.\n\nThis will generate the report and it will get downloaded to your device. Find it in your downloads folder.",
+    "title": "9  Randomised clinical trial in stroke",
+    "section": "9.2 Baseline characteristics",
+    "text": "9.2 Baseline characteristics\nHaving loaded the relevant dataset, we will go straight to generating a classic table for overview of the variables, typically what is included in papers as a Table 1.\n\nClick the “Evaluate” panel and\nselect the “Characteristics” sub-panel in the dropdown.\n\nThis is the section, where the characteristics panel is generated.\nIn the sidebar\n\nUnder “Select variable to stratify baseline”, select “active” to stratify by active trial treatment, and\nthen click “Evaluate”, wait a second and have a look at the table generated.\n\nThe table can be exported in a document format.\n\nGo to the “Download” panel at the top,\nunder “Report”, choose the desired document format (MS Word or LibreOffice), and\nclick “Download report”.\n\nThis will generate the report and it will get downloaded to your device. Find it in your downloads folder.",
     "crumbs": [
       "Case studies",
-      "<span class='chapter-number'>10</span>  <span class='chapter-title'>Randomised clinical trial in stroke</span>"
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Randomised clinical trial in stroke</span>"
     ]
   },
   {
     "objectID": "cases/case_trial.html#visualise-the-classic-outcome",
     "href": "cases/case_trial.html#visualise-the-classic-outcome",
-    "title": "10  Randomised clinical trial in stroke",
-    "section": "10.3 Visualise the classic outcome",
-    "text": "10.3 Visualise the classic outcome\nThe modified Rankin Scale (mRS) score has been used as the main outcome for a large number stroke trials.(“Tissue Plasminogen Activator for Acute Ischemic Stroke” 1995; Berkhemer et al. 2015; Blauenfeldt et al. 2023) The TALOS trial also used the mRS, but did not include a graph to show the distribution. Let’s create that graph now then:\n\nGo to “Visuals”, and\nselect “mrs_6” as the “Response variable” to see plotting options, and\nselect “Stacked horizontal bars” and\nselect “active” as the secondary variable to stratify by trial treatment, then\nclick “Plot” to view the results.\n\nTo export the plot\n\nClick the “Download” sidebar section to unfold the download options,\nspecify the details and select file format, and\nclick “Download”.\n\nOpen the plot locally to verify the results.",
+    "title": "9  Randomised clinical trial in stroke",
+    "section": "9.3 Visualise the classic outcome",
+    "text": "9.3 Visualise the classic outcome\nThe modified Rankin Scale (mRS) score has been used as the main outcome for a large number stroke trials.(“Tissue Plasminogen Activator for Acute Ischemic Stroke” 1995; Berkhemer et al. 2015; Blauenfeldt et al. 2023) The TALOS trial also used the mRS, but did not include a graph to show the distribution. Let’s create that graph now then:\n\nGo to “Visuals”, and\nselect “mrs_6” as the “Response variable” to see plotting options, and\nselect “Stacked horizontal bars” and\nselect “active” as the secondary variable to stratify by trial treatment, then\nclick “Plot” to view the results.\n\nTo export the plot\n\nClick the “Download” sidebar section to unfold the download options,\nspecify the details and select file format, and\nclick “Download”.\n\nOpen the plot locally to verify the results.",
     "crumbs": [
       "Case studies",
-      "<span class='chapter-number'>10</span>  <span class='chapter-title'>Randomised clinical trial in stroke</span>"
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Randomised clinical trial in stroke</span>"
     ]
   },
   {
     "objectID": "cases/case_trial.html#now-its-time-for-experimentation",
     "href": "cases/case_trial.html#now-its-time-for-experimentation",
-    "title": "10  Randomised clinical trial in stroke",
-    "section": "10.4 Now its time for experimentation",
-    "text": "10.4 Now its time for experimentation\nThe above instructions are intended to introduce some of the functionality of the FreesearchR app. Please review the sections to experiment to explore the functions, but also to explore the data you are using. Here are some questions to think about:\n\nWhat is the median age for men? And for women?\nHow is the distribution of of mRS score at 1 month?\nHow is the distribution of mRS score at 6 months grouped by sex?\nIn the trial introducing IVT treatment(“Tissue Plasminogen Activator for Acute Ischemic Stroke” 1995), several outcome scales were used and binned. How would this be done with the FreesearchR app?\n…\n\n\n\n\n\nBerkhemer, Olvert A., Puck S. S. Fransen, Debbie Beumer, et al. 2015. “A Randomized Trial of Intraarterial Treatment for Acute Ischemic Stroke.” New England Journal of Medicine 372 (1): 11–20. https://doi.org/10.1056/NEJMoa1411587.\n\n\nBlauenfeldt, Rolf Ankerlund, Niels Hjort, Jan Brink Valentin, et al. 2023. “Remote Ischemic Conditioning for Acute Stroke.” JAMA 330 (13): 1236. https://doi.org/10.1001/jama.2023.16893.\n\n\nDamsbo, Andreas Gammelgaard. 2023. Agdamsbo/stRoke: stRoke 23.6.3. Zenodo. https://doi.org/10.5281/ZENODO.8013980.\n\n\nKraglund, Kristian Lundsgaard, Janne Kaergaard Mortensen, Andreas Gammelgaard Damsbo, et al. 2018. “Neuroregeneration and Vascular Protection by Citalopram in Acute Ischemic Stroke (TALOS).” Stroke 49 (11): 2568–76. https://doi.org/10.1161/strokeaha.117.020067.\n\n\nKraglund, Kristian, Janne Mortensen, Erik Grove, Sren Paaske Johnsen, and Grethe Andersen. 2015. “TALOS: A Multicenter, Randomized, Double-Blind, Placebo-Controlled Trial to Test the Effects of Citalopram in Patients with Acute Stroke.” International Journal of Stroke 10 (6): 985–87. https://doi.org/10.1111/ijs.12485.\n\n\n“Tissue Plasminogen Activator for Acute Ischemic Stroke.” 1995. New England Journal of Medicine 333 (24): 1581–88. https://doi.org/10.1056/nejm199512143332401.",
+    "title": "9  Randomised clinical trial in stroke",
+    "section": "9.4 Now its time for experimentation",
+    "text": "9.4 Now its time for experimentation\nThe above instructions are intended to introduce some of the functionality of the FreesearchR app. Please review the sections to experiment to explore the functions, but also to explore the data you are using. Here are some questions to think about:\n\nWhat is the median age for men? And for women?\nHow is the distribution of of mRS score at 1 month?\nHow is the distribution of mRS score at 6 months grouped by sex?\nIn the trial introducing IVT treatment(“Tissue Plasminogen Activator for Acute Ischemic Stroke” 1995), several outcome scales were used and binned. How would this be done with the FreesearchR app?\n…\n\n\n\n\n\nBerkhemer, Olvert A., Puck S. S. Fransen, Debbie Beumer, et al. 2015. “A Randomized Trial of Intraarterial Treatment for Acute Ischemic Stroke.” New England Journal of Medicine 372 (1): 11–20. https://doi.org/10.1056/NEJMoa1411587.\n\n\nBlauenfeldt, Rolf Ankerlund, Niels Hjort, Jan Brink Valentin, et al. 2023. “Remote Ischemic Conditioning for Acute Stroke.” JAMA 330 (13): 1236. https://doi.org/10.1001/jama.2023.16893.\n\n\nDamsbo, Andreas Gammelgaard. 2023. Agdamsbo/stRoke: stRoke 23.6.3. Zenodo. https://doi.org/10.5281/ZENODO.8013980.\n\n\nKraglund, Kristian Lundsgaard, Janne Kaergaard Mortensen, Andreas Gammelgaard Damsbo, et al. 2018. “Neuroregeneration and Vascular Protection by Citalopram in Acute Ischemic Stroke (TALOS).” Stroke 49 (11): 2568–76. https://doi.org/10.1161/strokeaha.117.020067.\n\n\nKraglund, Kristian, Janne Mortensen, Erik Grove, Sren Paaske Johnsen, and Grethe Andersen. 2015. “TALOS: A Multicenter, Randomized, Double-Blind, Placebo-Controlled Trial to Test the Effects of Citalopram in Patients with Acute Stroke.” International Journal of Stroke 10 (6): 985–87. https://doi.org/10.1111/ijs.12485.\n\n\n“Tissue Plasminogen Activator for Acute Ischemic Stroke.” 1995. New England Journal of Medicine 333 (24): 1581–88. https://doi.org/10.1056/nejm199512143332401.",
     "crumbs": [
       "Case studies",
-      "<span class='chapter-number'>10</span>  <span class='chapter-title'>Randomised clinical trial in stroke</span>"
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Randomised clinical trial in stroke</span>"
     ]
   },
   {
     "objectID": "cases/case_overlapping_measures.html",
     "href": "cases/case_overlapping_measures.html",
-    "title": "11  Overlapping measures",
+    "title": "10  Overlapping measures",
     "section": "",
-    "text": "11.1 The Euler plot\nFor the following case study on using the FreesearchR tool, the following article will be used as an example: “Predictors for Wellbeing and Characteristics of Mental Health After Stroke.” (Damsbo et al. 2020).\nThis article includes a table of baseline characteristics, a regression table and an Euler plot of overlapping markers of poor mental health after stroke. Based on an anonymised dataset, the basics of each of these elements will be recreated in the following.\nThe Euler plot is an area-accurate plot of overlapping features. This can be used to visualise how patients suffer from several diseases or how symptoms of mental health are overlapping.\nPlotting the Euler plot is based on dichotomised categorical variables (2 levels). In the FreesearchR app, categorical variables can be created from continuous data.",
+    "text": "10.1 The Euler plot\nFor the following case study on using the FreesearchR tool, the following article will be used as an example: “Predictors for Wellbeing and Characteristics of Mental Health After Stroke.” (Damsbo et al. 2020).\nThis article includes a table of baseline characteristics, a regression table and an Euler plot of overlapping markers of poor mental health after stroke. Based on an anonymised dataset, the basics of each of these elements will be recreated in the following.\nThe Euler plot is an area-accurate plot of overlapping features. This can be used to visualise how patients suffer from several diseases or how symptoms of mental health are overlapping.\nPlotting the Euler plot is based on dichotomised categorical variables (2 levels). In the FreesearchR app, categorical variables can be created from continuous data.",
     "crumbs": [
       "Case studies",
-      "<span class='chapter-number'>11</span>  <span class='chapter-title'>Overlapping measures</span>"
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>Overlapping measures</span>"
     ]
   },
   {
     "objectID": "cases/case_overlapping_measures.html#load-the-data",
     "href": "cases/case_overlapping_measures.html#load-the-data",
-    "title": "11  Overlapping measures",
-    "section": "11.2 Load the data",
-    "text": "11.2 Load the data\nStart of by launching the FreesearchR app (click this link).\n\nGo to the “Get started” tab,\nunder “Choose your data source”, select “Local or sample data”,\nthen under “Select data source”, select “stRoke”, and\nthen under “Select a dataset”, select “trial”.\n\nThis should load the data, and you can press the “Quick overview” to preview the data classes and missing values.\nIn the section “Select variables for final import”, you can decide to set a missingness threshold and specify variables to initially include. Leaves these options at the default for now. For this exercise, just include all variables.",
+    "title": "10  Overlapping measures",
+    "section": "10.2 Load the data",
+    "text": "10.2 Load the data\nStart of by launching the FreesearchR app (click this link).\n\nGo to the “Get started” tab,\nunder “Choose your data source”, select “Local or sample data”,\nthen under “Select data source”, select “stRoke”, and\nthen under “Select a dataset”, select “trial”.\n\nThis should load the data, and you can press the “Quick overview” to preview the data classes and missing values.\nIn the section “Select variables for final import”, you can decide to set a missingness threshold and specify variables to initially include. Leaves these options at the default for now. For this exercise, just include all variables.",
     "crumbs": [
       "Case studies",
-      "<span class='chapter-number'>11</span>  <span class='chapter-title'>Overlapping measures</span>"
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>Overlapping measures</span>"
     ]
   },
   {
     "objectID": "cases/case_overlapping_measures.html#baseline-characteristics",
     "href": "cases/case_overlapping_measures.html#baseline-characteristics",
-    "title": "11  Overlapping measures",
-    "section": "11.3 Baseline characteristics",
-    "text": "11.3 Baseline characteristics\nSee “Baseline characteristics” on how to create a baseline characteristics table.",
+    "title": "10  Overlapping measures",
+    "section": "10.3 Baseline characteristics",
+    "text": "10.3 Baseline characteristics\nSee “Baseline characteristics” on how to create a baseline characteristics table.",
     "crumbs": [
       "Case studies",
-      "<span class='chapter-number'>11</span>  <span class='chapter-title'>Overlapping measures</span>"
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>Overlapping measures</span>"
     ]
   },
   {
     "objectID": "cases/case_overlapping_measures.html#plotting",
     "href": "cases/case_overlapping_measures.html#plotting",
-    "title": "11  Overlapping measures",
-    "section": "11.4 Plotting",
-    "text": "11.4 Plotting\nNow on to the plotting. I will start by showing how to visualise the overlapping features of hypertension, diabetes and living alone:\n\nOpen the “Visuals” panel,\nselect “hypertension” as the “Response variable” to see plotting options, and\nselect “Euler diagram” and\nselect “diabetes” and “cohabitation” as “Additional variables”,\nclick “Plot”.\n\n\n11.4.1 Creating categorical variables\nIf you want to create new dichotomous (2-level categorical) variables from continuous data, then follow the below steps (as an exaple the “mfi_6” variable will be used):\n\nGo to “Prepare” -&gt; “Edit and create data”, the\nselect “New factor” (factor is the technical term for a categorical variable), and then\nin the pop-up window, under “Variable to cut”, select “mfi_6”,\nkeep the “Method” “fixed”, and choose “2” under “Number of breaks” to create a categorical variable with 2 levels.\nSelect the cut-off between the two levels to 12 for the “mfi_6” variable, and then\nclick “Create factor variable”.\n\nA new variable called “mfi_6_cut” is now created. Repeat the above steps for other variables you want to cut.\n\n\n11.4.2 (Re)ordering categorical variables\nSome scoring systems are designed to have a higher score correspond to worse outcome and others are opposite. To specify the order of the categorical levels and allow for correct plotting with the Euler plot (the plots the first level), follow these steps:\n\nWhile in the same panel (“Prepare” -&gt; “Edit and create data”), click the “Reorder factor levels”, and\norder the levels with the first level at the top (drag in the small 3x3 dot grid to the left of the level names), and then\nclick “Update factor variable”",
+    "title": "10  Overlapping measures",
+    "section": "10.4 Plotting",
+    "text": "10.4 Plotting\nNow on to the plotting. I will start by showing how to visualise the overlapping features of hypertension, diabetes and living alone:\n\nOpen the “Visuals” panel,\nselect “hypertension” as the “Response variable” to see plotting options, and\nselect “Euler diagram” and\nselect “diabetes” and “cohabitation” as “Additional variables”,\nclick “Plot”.\n\n\n10.4.1 Creating categorical variables\nIf you want to create new dichotomous (2-level categorical) variables from continuous data, then follow the below steps (as an exaple the “mfi_6” variable will be used):\n\nGo to “Prepare” -&gt; “Edit and create data”, the\nselect “New factor” (factor is the technical term for a categorical variable), and then\nin the pop-up window, under “Variable to cut”, select “mfi_6”,\nkeep the “Method” “fixed”, and choose “2” under “Number of breaks” to create a categorical variable with 2 levels.\nSelect the cut-off between the two levels to 12 for the “mfi_6” variable, and then\nclick “Create factor variable”.\n\nA new variable called “mfi_6_cut” is now created. Repeat the above steps for other variables you want to cut.\n\n\n10.4.2 (Re)ordering categorical variables\nSome scoring systems are designed to have a higher score correspond to worse outcome and others are opposite. To specify the order of the categorical levels and allow for correct plotting with the Euler plot (the plots the first level), follow these steps:\n\nWhile in the same panel (“Prepare” -&gt; “Edit and create data”), click the “Reorder factor levels”, and\norder the levels with the first level at the top (drag in the small 3x3 dot grid to the left of the level names), and then\nclick “Update factor variable”",
     "crumbs": [
       "Case studies",
-      "<span class='chapter-number'>11</span>  <span class='chapter-title'>Overlapping measures</span>"
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>Overlapping measures</span>"
     ]
   },
   {
     "objectID": "cases/case_overlapping_measures.html#now-its-time-for-experimentation",
     "href": "cases/case_overlapping_measures.html#now-its-time-for-experimentation",
-    "title": "11  Overlapping measures",
-    "section": "11.5 Now its time for experimentation",
-    "text": "11.5 Now its time for experimentation\n\nTry create categorical variables from the age variable to create a baseline table grouped by age below or above 70.\nCreate an Euler diagram of age (below/above 70), cohabitation and male sex.\nCreate and Euler diagram of MFI, MDI (cut-off at 20) and WHO (cut-off at 17). Please note the the WHO should range from 0-100, but the included variable is scaled down by a factor of 4 and ranges 0-25.\n…\n\n\n\n\n\nDamsbo, Andreas Gammelgaard, Kristian Lundsgaard Kraglund, Henriette Nørmølle Buttenschøn, Søren Paaske Johnsen, Grethe Andersen, and Janne Kaergaard Mortensen. 2020. “Predictors for Wellbeing and Characteristics of Mental Health After Stroke.” Journal of Affective Disorders 264 (March): 358–64. https://doi.org/10.1016/j.jad.2019.12.032.",
+    "title": "10  Overlapping measures",
+    "section": "10.5 Now its time for experimentation",
+    "text": "10.5 Now its time for experimentation\n\nTry create categorical variables from the age variable to create a baseline table grouped by age below or above 70.\nCreate an Euler diagram of age (below/above 70), cohabitation and male sex.\nCreate and Euler diagram of MFI, MDI (cut-off at 20) and WHO (cut-off at 17). Please note the the WHO should range from 0-100, but the included variable is scaled down by a factor of 4 and ranges 0-25.\n…\n\n\n\n\n\nDamsbo, Andreas Gammelgaard, Kristian Lundsgaard Kraglund, Henriette Nørmølle Buttenschøn, Søren Paaske Johnsen, Grethe Andersen, and Janne Kaergaard Mortensen. 2020. “Predictors for Wellbeing and Characteristics of Mental Health After Stroke.” Journal of Affective Disorders 264 (March): 358–64. https://doi.org/10.1016/j.jad.2019.12.032.",
     "crumbs": [
       "Case studies",
-      "<span class='chapter-number'>11</span>  <span class='chapter-title'>Overlapping measures</span>"
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>Overlapping measures</span>"
     ]
   },
   {
     "objectID": "further/training.html",
     "href": "further/training.html",
-    "title": "12  Training",
+    "title": "11  Training",
     "section": "",
     "text": "Coding can be like doing sodoku’s or solving riddles. And being good at is a valuable skill. Even in the age of AI’s, reading, understanding and troubleshooting code is still a central skill for researchers. Also clinical researchers!\nOn tool to use for training your coding-muscles is Exercism. This is a great place to start for open languages (R, Python, Julia or something more exotic), where everything can run in the browser and you don’t need to download anything. You can track your progress and get hints.",
     "crumbs": [
       "Going even further with R",
-      "<span class='chapter-number'>12</span>  <span class='chapter-title'>Training</span>"
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>Training</span>"
     ]
   },
   {
     "objectID": "further/study.html",
     "href": "further/study.html",
-    "title": "13  Studying and references",
+    "title": "12  Studying and references",
     "section": "",
     "text": "R is an open source language with a large, diverse and engaged community. This has also resulted in an enourmous amount of online resources. Finding a good can be a little challenging. Below are som well-written and high quality resources.\nR for Data Science (2e) is basic curriculum for everyone using R for data science. Use it for lookup or casual reading if you’re into that.\nR for Health Data Science provides relevant examples for data analysis in Health Research.\nHealthcare R Book by Thanh G Phan, Monash University, Melbourne. This is a comprehensive book on advanced data analysis in R.\nThe FreesearchR project is not affiliated with the listed references above.",
     "crumbs": [
       "Going even further with R",
-      "<span class='chapter-number'>13</span>  <span class='chapter-title'>Studying and references</span>"
+      "<span class='chapter-number'>12</span>  <span class='chapter-title'>Studying and references</span>"
     ]
   },
   {
     "objectID": "further/redcap.html",
     "href": "further/redcap.html",
-    "title": "14  Using R for REDCap",
+    "title": "13  Using R for REDCap",
     "section": "",
     "text": "REDCap is a very popular tool in many health research centers around the world. The REDCapCAST package provides great tools for migrating data to REDCap and to exporting data to R.",
     "crumbs": [
       "Going even further with R",
-      "<span class='chapter-number'>14</span>  <span class='chapter-title'>Using R for REDCap</span>"
+      "<span class='chapter-number'>13</span>  <span class='chapter-title'>Using R for REDCap</span>"
     ]
   },
   {
     "objectID": "background/presentations.html",
     "href": "background/presentations.html",
-    "title": "15  Presentations",
+    "title": "14  Presentations",
     "section": "",
-    "text": "15.1 European Stroke Organisation Conference 2025\nIn addition to making the FreesearchR app freely available in the browser and as a package for R, the project has also been presented publicly at different occasions.\nThe FreesearchR app was first presented publicly as an electronic poster at the European Stroke Organisation Conference (ESOC), Helsinki, Finland in May 2025. The title of the poster was “Removing barriers in clinical stroke research: A guided, free and open-source data analysis tool”.(“11th European Stroke Organisation Conference Abstracts  21-23 May 2025, Helsinki, Finland” 2025) At the time of submitting the abstract for the conference, the working title of the project was “freesearcheR”, which was since changed to “FreesearchR”, though the overall aim has remained the same.",
+    "text": "14.1 European Stroke Organisation Conference 2025\nIn addition to making the FreesearchR app freely available in the browser and as a package for R, the project has also been presented publicly at different occasions.\nThe FreesearchR app was first presented publicly as an electronic poster at the European Stroke Organisation Conference (ESOC), Helsinki, Finland in May 2025. The title of the poster was “Removing barriers in clinical stroke research: A guided, free and open-source data analysis tool”.(“11th European Stroke Organisation Conference Abstracts  21-23 May 2025, Helsinki, Finland” 2025) At the time of submitting the abstract for the conference, the working title of the project was “freesearcheR”, which was since changed to “FreesearchR”, though the overall aim has remained the same.",
     "crumbs": [
       "FreesearchR community",
-      "<span class='chapter-number'>15</span>  <span class='chapter-title'>Presentations</span>"
+      "<span class='chapter-number'>14</span>  <span class='chapter-title'>Presentations</span>"
     ]
   },
   {
     "objectID": "background/presentations.html#zanzibar-workshops",
     "href": "background/presentations.html#zanzibar-workshops",
-    "title": "15  Presentations",
-    "section": "15.2 Zanzibar Workshops",
-    "text": "15.2 Zanzibar Workshops\nDuring October 2025, two workshops introducing the use of the FreesearchR app was conducted at the Jitimai Hospital in Zanzibar City, Zanzibar, Tanzania. The first day, different features of the app was introduced working with sample data. The second day participants brought their own data sets and projects, which was then the basis of the workshop to explore different options using the FreesearchR app.",
+    "title": "14  Presentations",
+    "section": "14.2 Zanzibar Workshops",
+    "text": "14.2 Zanzibar Workshops\nDuring October 2025, two workshops introducing the use of the FreesearchR app was conducted at the Jitimai Hospital in Zanzibar City, Zanzibar, Tanzania. The first day, different features of the app was introduced working with sample data. The second day participants brought their own data sets and projects, which was then the basis of the workshop to explore different options using the FreesearchR app.",
     "crumbs": [
       "FreesearchR community",
-      "<span class='chapter-number'>15</span>  <span class='chapter-title'>Presentations</span>"
+      "<span class='chapter-number'>14</span>  <span class='chapter-title'>Presentations</span>"
     ]
   },
   {
     "objectID": "background/presentations.html#forskningens-dag-2025-research-day-gødstrup-2025",
     "href": "background/presentations.html#forskningens-dag-2025-research-day-gødstrup-2025",
-    "title": "15  Presentations",
-    "section": "15.3 Forskningens Dag 2025 (Research Day Gødstrup 2025)",
-    "text": "15.3 Forskningens Dag 2025 (Research Day Gødstrup 2025)\nAt the “Forskningens Dag 2025” at Gødstrup Regional Hospital, Region Midt, Denmark the FreesearchR project was presented with a physical poster on November 5, 2025.\n\n\n\n\n“11th European Stroke Organisation Conference Abstracts  21-23 May 2025, Helsinki, Finland.” 2025. European Stroke Journal 10 (2_suppl): 3–789. https://doi.org/10.1177/23969873251329993.",
+    "title": "14  Presentations",
+    "section": "14.3 Forskningens Dag 2025 (Research Day Gødstrup 2025)",
+    "text": "14.3 Forskningens Dag 2025 (Research Day Gødstrup 2025)\nAt the “Forskningens Dag 2025” at Gødstrup Regional Hospital, Region Midt, Denmark the FreesearchR project was presented with a physical poster on November 5, 2025.\n\n\n\n\n“11th European Stroke Organisation Conference Abstracts  21-23 May 2025, Helsinki, Finland.” 2025. European Stroke Journal 10 (2_suppl): 3–789. https://doi.org/10.1177/23969873251329993.",
     "crumbs": [
       "FreesearchR community",
-      "<span class='chapter-number'>15</span>  <span class='chapter-title'>Presentations</span>"
+      "<span class='chapter-number'>14</span>  <span class='chapter-title'>Presentations</span>"
     ]
   },
   {
     "objectID": "background/community.html",
     "href": "background/community.html",
-    "title": "16  A community",
+    "title": "15  A community",
     "section": "",
-    "text": "16.1 The Zanzibar FreesearchR user group\nMoving the FreesearchR project and app forward very much depends on user feedback and inputs from the community of the people around the project.\nDuring October 2025 two FreesearchR workshops were conducted at the Jitimai Hospital in Zanzibar City, Zanzibar, Tanzania, with participation from different hospital staff members including medical students, therapists, data administrators and medical doctors, as well as staff from the Zanzibar Health Research Institute.\nAfter these workshops a Zanzibar FreesearchR user group was established mainly based on a WhatsApp group chat.\nThis group chat has been the basis for discussions on specific features, feedback, help and feature requests. On November 26, 2025 a user survey was launched requesting votes on what to prioritise next, with members allowed to vote for one or more option. Options were chosen based on previous feedback and discussions and were\nIn two days this survey engaged 8 members of the user group with most voting for the first option, and work was promptly started to introduce video instructions. The other options will also be considered moving the project forward.",
+    "text": "15.1 The Zanzibar FreesearchR user group\nMoving the FreesearchR project and app forward very much depends on user feedback and inputs from the community of the people around the project.\nDuring October 2025 two FreesearchR workshops were conducted at the Jitimai Hospital in Zanzibar City, Zanzibar, Tanzania, with participation from different hospital staff members including medical students, therapists, data administrators and medical doctors, as well as staff from the Zanzibar Health Research Institute.\nAfter these workshops a Zanzibar FreesearchR user group was established mainly based on a WhatsApp group chat.\nThis group chat has been the basis for discussions on specific features, feedback, help and feature requests. On November 26, 2025 a user survey was launched requesting votes on what to prioritise next, with members allowed to vote for one or more option. Options were chosen based on previous feedback and discussions and were\nIn two days this survey engaged 8 members of the user group with most voting for the first option, and work was promptly started to introduce video instructions. The other options will also be considered moving the project forward.",
     "crumbs": [
       "FreesearchR community",
-      "<span class='chapter-number'>16</span>  <span class='chapter-title'>A community</span>"
+      "<span class='chapter-number'>15</span>  <span class='chapter-title'>A community</span>"
     ]
   },
   {
     "objectID": "background/community.html#the-zanzibar-freesearchr-user-group",
     "href": "background/community.html#the-zanzibar-freesearchr-user-group",
-    "title": "16  A community",
+    "title": "15  A community",
     "section": "",
     "text": "Video explanations and examples\nOnline workshops\nMore advanced analyses\nMore options for plotting data\nTranslating to kiswahili and other languages",
     "crumbs": [
       "FreesearchR community",
-      "<span class='chapter-number'>16</span>  <span class='chapter-title'>A community</span>"
+      "<span class='chapter-number'>15</span>  <span class='chapter-title'>A community</span>"
     ]
   },
   {
     "objectID": "background/community.html#other-communities",
     "href": "background/community.html#other-communities",
-    "title": "16  A community",
-    "section": "16.2 Other communities",
-    "text": "16.2 Other communities\nOther communities may be established when possible.",
+    "title": "15  A community",
+    "section": "15.2 Other communities",
+    "text": "15.2 Other communities\nOther communities may be established when possible.",
     "crumbs": [
       "FreesearchR community",
-      "<span class='chapter-number'>16</span>  <span class='chapter-title'>A community</span>"
+      "<span class='chapter-number'>15</span>  <span class='chapter-title'>A community</span>"
+    ]
+  },
+  {
+    "objectID": "qa/qa.html",
+    "href": "qa/qa.html",
+    "title": "Appendix A — Questions and answers",
+    "section": "",
+    "text": "A.1 Questions and answers\nBelow we have collected some user questions and answers to help you get started with common tasks.",
+    "crumbs": [
+      "Appendices",
+      "<span class='chapter-number'>A</span>  <span class='chapter-title'>Questions and answers</span>"
+    ]
+  },
+  {
+    "objectID": "qa/qa.html#questions-and-answers",
+    "href": "qa/qa.html#questions-and-answers",
+    "title": "Appendix A — Questions and answers",
+    "section": "",
+    "text": "A.1.1 On summary statistics\n\nBut I want to ask a question I want to know to get summary statistics for numeric variable. So how I can get for this program?\n\nYou can find basic statistics mainly in two places. In the “Prepare” -&gt; “Overview and filter” you can click “Browse observations”. Here you can see basic statistics in the top row for each variable. In the “Evaluate” -&gt; “Characteristics” you can generate a table to see some additional details.\nIn the sidebar you can choose between “Minimal” or “Extensive” detail level.\n\n\nA.1.2 On data comparisons\n\nThen what about chi square value to see whether two categories related or not because I was seeing only correlation?\n\nWhen you generate characteristics table, you can choose in sidebar to stratify (or group) the table and then to compare the strata (groups). This will give you relevant comparisons.",
+    "crumbs": [
+      "Appendices",
+      "<span class='chapter-number'>A</span>  <span class='chapter-title'>Questions and answers</span>"
     ]
   },
   {
