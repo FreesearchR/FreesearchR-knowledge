@@ -43,6 +43,9 @@ library(autonewsmd)
   an <- autonewsmd$new(repo_name = "FreesearchR-knowledge")
   an$generate()
   an$write(force = TRUE)
+  git2r::add(path = "NEWS.md")
+  git2r::commit(message = paste("docs: news for",latest_tag))
+  # git2r::push()
 }
 
 # pak::pak("usethis")
