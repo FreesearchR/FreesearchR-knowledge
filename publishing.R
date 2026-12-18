@@ -20,14 +20,21 @@ babelquarto::render_book(file.path(".", "book"),site_url = "https://knowledge.fr
 
 ## Generating NEWS.md file
 # pak::pak("autonewsmd")
+
+## STEPS
+## 
+## Update version in DESCRIPTION
+## Run script below to update NEWS.md
+## Release latest version
+
 library(autonewsmd)
-{an <- autonewsmd$new(repo_name = "FreesearchR-knowledge")
+{git2r::tag(name = paste0("v",gsub('Version: ','',readLines(here::here('DESCRIPTION'))[3])))
+an <- autonewsmd$new(repo_name = "FreesearchR-knowledge")
 an$generate()
 an$write(force = TRUE)}
 
 # pak::pak("usethis")
 usethis::use_github_release()
-
 ## On custom translations
 ## 
 ## See: https://quarto.org/docs/authoring/language.html#custom-translations
