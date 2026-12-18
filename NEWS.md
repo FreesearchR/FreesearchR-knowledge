@@ -2,6 +2,28 @@
 
 # FreesearchR-knowledge NEWS
 
+## v2026.12.4 (2026-12-18)
+
+#### New features
+
+- advanced use and deployment in its own chapter
+  ([a79ac79](https://github.com/FreesearchR/FreesearchR-knowledge/tree/a79ac794fe5da9234841794d08704e265b0ddc41))
+
+#### Bug fixes
+
+- line height adjustment
+  ([8050ae3](https://github.com/FreesearchR/FreesearchR-knowledge/tree/8050ae33a976a4ba3615677bd5c20f1e9f88af1f))
+- auto commit news.md
+  ([9e9a703](https://github.com/FreesearchR/FreesearchR-knowledge/tree/9e9a70329e1c7bca65783d824367dca6abf00b5b))
+
+#### Docs
+
+- latest news
+  ([616f143](https://github.com/FreesearchR/FreesearchR-knowledge/tree/616f14387d42c52e6ea0a7a37184b38a9ccbf7fa))
+
+Full set of changes:
+[`v2026.12.3...v2026.12.4`](https://github.com/FreesearchR/FreesearchR-knowledge/compare/v2026.12.3...v2026.12.4)
+
 ## v2026.12.3 (2026-12-18)
 
 #### Bug fixes
